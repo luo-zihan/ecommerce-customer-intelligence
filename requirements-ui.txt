@@ -1,0 +1,16 @@
+# DA-P01 Data Analytics Studio (UI) - verified direct-dependency versions
+#
+# NOT a lockfile. Only the packages below were checked (2026-12-18, DAY02-WP07-GIT-G0) on the
+# Anaconda interpreter used for UI work: Python 3.13.9. Transitive dependencies are NOT pinned or listed.
+# Recorded for reproduction only; nothing was installed. Do not install or upgrade without authorization.
+#
+# streamlit, pandas, plotly, openpyxl : imported by studio/*.py
+# numpy                               : imported by tests/test_studio_ui_v03_r02.py (and used by pandas)
+# matplotlib                          : not imported directly by studio/ or tests/; recorded because the
+#                                       accepted V0.1/V0.2 baseline ENVIRONMENT.json lists it
+streamlit==1.51.0
+pandas==2.3.3
+numpy==2.3.5
+plotly==6.3.0
+matplotlib==3.10.6
+openpyxl==3.1.5

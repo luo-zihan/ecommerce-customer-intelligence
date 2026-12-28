@@ -1,0 +1,4 @@
+{
+  "_comment": "Copy to data_sources.local.json (git-ignored) and set data_dir for this machine, or set env DA_P01_DATA_DIR. data_dir must contain archive.zip, archive/*.csv and evidence/csv_manifest.csv. Read-only source.",
+  "data_dir": ""
+}

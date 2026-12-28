@@ -1,0 +1,21 @@
+{
+  "_source": "DA-P01 B02-03 quality report observation baselines (task brief B02-04 section 6). Expected values only; actual values are recomputed by SQL/Python.",
+  "geolocation_excess_full_dup_rows": 261831,
+  "review_id_excess_dup_rows": 814,
+  "product_category_missing": 610,
+  "category_translation_orphan_product_rows": 13,
+  "category_translation_orphan_distinct": 2,
+  "core_fk_orphans_total": 0,
+  "reviews_total": 99224,
+  "score_counts": {"1": 11424, "2": 3151, "3": 8179, "4": 19142, "5": 57328},
+  "message_present_nonblank": 40950,
+  "title_or_message_present_nonblank": 42687,
+  "common_orders": 97916,
+  "common_item_rows": 111705,
+  "theoretical_direct_join_rows": 117329,
+  "inflated_orders": 3438,
+  "items_price_total": "13591643.70",
+  "items_freight_total": "2251909.54",
+  "payments_total": "16008872.12",
+  "payments_minus_items": "165318.88"
+}

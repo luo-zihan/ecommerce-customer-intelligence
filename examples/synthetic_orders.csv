@@ -1,0 +1,5 @@
+order_id,order_date,category,units,amount
+DEMO-001,2026-01-06,office,2,180
+DEMO-002,2026-01-16,home,1,250
+DEMO-003,2026-02-03,office,3,270
+DEMO-004,2026-02-22,home,1,320
